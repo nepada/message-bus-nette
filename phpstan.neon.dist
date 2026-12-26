@@ -27,6 +27,11 @@ parameters:
 
     ignoreErrors:
         - # pre-validated config
+            message: '#^Only booleans are allowed in a negated boolean, mixed given\.$#'
+            identifier: booleanNot.exprNotBoolean
+            count: 1
+            path: src/MessageBusNette/DI/MessageBusExtension.php
+        - # pre-validated config
             message: '#^Cannot access property \$onError on mixed\.$#'
             identifier: property.nonObject
             count: 1
